@@ -18,7 +18,7 @@ Hi, I'm **Nguyễn Huy**, a third-year Software Engineering student at UIT. I bu
 | Competition | Result | My role | Scale |
 | :--- | :--- | :--- | :--- |
 | [IT Consultant Challenge 2026](https://itconsultantchallenge.org/en) - Code MeLy & Netcompany Vietnam | 🥇 **Champion** | Team leader, backend | 160+ teams |
-| [AISC 2026](https://httt.uit.edu.vn/aisc/) - Advanced Information Systems Contest | 🥇 **1st place**, Data Driven Business | Team lead (later stage), full-stack | 36 registered teams |
+| [AISC 2026](https://httt.uit.edu.vn/aisc/) - Advanced Information Systems Contest | 🥇 **1st place**, Data Driven Business - [certificate](./assets/aisc-certificate.webp) | Team lead (later stage), full-stack | 36 registered teams |
 | [MoMo Tech Contest 2026](https://techday.momo.vn/index.html) - Student Track | 🏅 **Top 30** - [certificate](./assets/momo-certificate.webp) | Backend, AI | 500+ registered teams |
 
 <p align="center">
