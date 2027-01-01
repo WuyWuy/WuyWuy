@@ -37,17 +37,17 @@ Hi, I'm **Nguyễn Huy**, a third-year Software Engineering student at UIT. I bu
 
 ## 🗺️ Selected projects
 
-**[Order checkpoints](https://github.com/WuyWuy/ag.md-itcc-2026)** - ITCC 2026, team of 3<br />
+**[Order checkpoints](https://github.com/WuyWuy/ag.md-itcc-2026)** - ITCC 2026, team ag.md (3 members)<br />
 A web app that catches order errors before the truck leaves: AI reads the order and a person approves it, picking is checked by barcode, and loading is recorded by photo.<br />
 **My part:** led the team and set up the monorepo, Git workflow and shared API contract. Designed the database and built the backend, from orders, picking and loading to KPIs. Connected the AI intake, simulated ERP connectors, tests and CI.<br />
 `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `React`
 
-**[AquaMekong](https://github.com/IkenUyh/aquamekong-platform)** - AISC 2026, team Orient<br />
+**[AquaMekong](https://github.com/IkenUyh/aquamekong-platform)** - AISC 2026, team Orient (5 members)<br />
 A platform that monitors and forecasts salinity in the Mekong Delta, then turns the forecast into advice for growers.<br />
 **My part:** led the team in the later stage. Built the farmer features across React and Spring Boot: field profiles, salinity thresholds by crop stage and yield-loss estimates. Collected data and curated monitoring stations for model training.<br />
 `Java` `Spring Boot` `PostGIS` `Python` `FastAPI` `React`
 
-**[Second Look](https://github.com/IkenUyh/ag.md-momocontest-2026)** - MoMo Tech Contest 2026, team ag.md<br />
+**[Second Look](https://github.com/IkenUyh/ag.md-momocontest-2026)** - MoMo Tech Contest 2026, team ag.md (3 members)<br />
 An anti-scam assistant for e-wallet users. It steps in when a chat looks suspicious, when money is about to move, and right after a scam happens.<br />
 **My part:** built the feature that groups fraud cases into scam rings, masked sensitive data before it reaches the AI model, and tested the product on 9 real scam cases. Also built some of the frontend pages.<br />
 `Python` `FastAPI` `PostgreSQL` `React` `Docker` `AWS`
