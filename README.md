@@ -65,6 +65,6 @@ An anti-scam assistant for e-wallet users. It steps in when a chat looks suspici
 
 **[University of Information Technology, VNU-HCM](https://en.uit.edu.vn/)** - Software Engineering, third year
 
-- GPA: 8.70/10
-- Academic Encouragement Scholarship, Semester 2, 2024–2025
-- IELTS General Training 7.0, August 2026
+\- GPA: 8.70/10<br />
+\- Academic Encouragement Scholarship, Semester 2, 2024–2025<br />
+\- IELTS General Training 7.0, August 2026
